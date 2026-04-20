@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Clima Bom</title>
+    <link rel="stylesheet" href="estilo/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="32x32" href="estilo/imagens/clima-bom-mini-logo.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="estilo/imagens/clima-bom-mini-logo.png">
+</head>
+<body>
+<div class="main-content">
+        <div class="container">
+            <img class="logo" src="estilo/imagens/clima-bom-logo.png" alt="Logo">
+            <h5>Confira a previsão do tempo atualizados!</h5>
+
+            <input type="text" id="cidade" placeholder="Digite a cidade" onkeydown="teclaEnter(event)">
+            <button onclick="buscarClima()">Buscar</button>
+            
+            <button onclick="buscarPorLocalizacao()">Usar minha localização</button>
+
+            <div id="resultado"></div>   
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 - Clima Bom - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

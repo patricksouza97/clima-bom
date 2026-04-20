@@ -1,0 +1,170 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(to right, #74ebd5, #acb6e5);
+    display: flex;
+    flex-direction: column; 
+    min-height: 100vh; 
+    margin: 0;
+}
+
+.logo {
+    height: 90px;
+    width: 160px;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 400px;
+    margin: auto;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+input, button {
+    padding: 10px;
+    margin: 5px;
+}
+
+input {
+    width: 70%;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #3498db;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+img {
+    width: 80px;
+}
+
+#resultado {
+    margin-top: 20px;
+}
+
+.loading {
+    font-style: italic;
+    color: gray;
+}
+
+.loader {
+    border: 6px solid #f3f3f3;
+    border-top: 6px solid #3498db;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    margin: 20px auto;
+    animation: girar 1s linear infinite;
+}
+
+@keyframes girar {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+#resultado p {
+    margin: 5px 0;
+}
+
+hr {
+    margin: 10px 0;
+    border: 0;
+    border-top: 1px solid #ddd;
+}
+
+.temp-principal {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.cards {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.card {
+    flex: 1;
+    padding: 10px;
+}
+
+.card p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.card strong {
+    font-size: 18px;
+}
+
+.previsao {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.card-previsao {
+    background: rgba(255,255,255,0.6);
+    backdrop-filter: blur(10px);
+    padding: 10px;
+    border-radius: 10px;
+    min-width: 80px;
+    text-align: center;
+}
+
+.card-previsao img {
+    width: 50px;
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 20px;
+    }
+
+    .temp-principal {
+        font-size: 28px;
+    }
+
+    .card {
+        padding: 8px;
+    }
+
+    .card p {
+        font-size: 12px;
+    }
+
+    .card strong {
+        font-size: 16px;
+    }
+
+    input {
+        width: 100%;
+    }
+}
+
+.main-content {
+    flex: 1; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
